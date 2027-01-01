@@ -10,32 +10,35 @@ UPD 22.07.2025: теперь во всех источниках epg исполь
 
 ---
 
-# 🔄 Обновлено: 2026-12-31 05:38 UTC
+# 🔄 Обновлено: 2027-01-01 02:37 UTC
 
 **1. основной файл EPG.ONE с прямоугольными пиконами с прозрачным фоном**
 
-**Статус:** ❌ Ошибка
-**Источник:** `http://epg.one/epg2.xml.gz`
-**Причина:** Ошибка загрузки: HTTPConnectionPool(host='epg.one', port=80): Max retries exceeded with url: /epg2.xml.gz (Caused by ConnectTimeoutError(<HTTPConnection(host='epg.one', port=80) at 0x7fd558b6d850>, 'Connection to epg.one timed out. (connect timeout=45)'))
+**Размер:** 33.19 MB
+
+**Ссылка для плеера (GitHub Raw):**
+`https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/epg2.xml.gz`
 
 ---
 **2. основной файл EPG.ONE с квадратными пиконами с темным фоном**
 
-**Статус:** ❌ Ошибка
-**Источник:** `http://epg.one/epg.xml.gz`
-**Причина:** Ошибка загрузки: HTTPConnectionPool(host='epg.one', port=80): Max retries exceeded with url: /epg.xml.gz (Caused by ConnectTimeoutError(<HTTPConnection(host='epg.one', port=80) at 0x7fd558327250>, 'Connection to epg.one timed out. (connect timeout=45)'))
+**Размер:** 33.19 MB
+
+**Ссылка для плеера (GitHub Raw):**
+`https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/epg.xml.gz`
 
 ---
 **3. облегченный файл EPG.ONE с квадратными пиконами с темным фоном**
 
-**Статус:** ❌ Ошибка
-**Источник:** `http://epg.one/epg.xml`
-**Причина:** Ошибка загрузки: HTTPConnectionPool(host='epg.one', port=80): Max retries exceeded with url: /epg.xml (Caused by ConnectTimeoutError(<HTTPConnection(host='epg.one', port=80) at 0x7fd558326050>, 'Connection to epg.one timed out. (connect timeout=45)'))
+**Размер:** 7.86 MB
+
+**Ссылка для плеера (GitHub Raw):**
+`https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/epg.xml`
 
 ---
 **4. облегченный файл iptvx.one (архив на 14 дней / без описаний)**
 
-**Размер:** 19.8 MB
+**Размер:** 20.94 MB
 
 **Ссылка для плеера (GitHub Raw):**
 `https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/EPG_LITE.xml.gz`
